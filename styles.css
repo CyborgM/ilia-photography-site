@@ -49,6 +49,8 @@ p { line-height: 1.65; margin-block: 14px 0; max-width: 58ch; }
 .photo img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; }
 .category { padding-block: 30px 54px; border-top: 1px solid var(--line); }
 .section-heading { display: flex; justify-content: space-between; align-items: end; gap: 20px; }
+.session-details { margin: 20px 0 0; padding-inline-start: 20px; max-width: 58ch; line-height: 1.65; }
+.session-details li + li { margin-top: 6px; }
 .category .section-heading { margin-bottom: 22px; }
 .about { display: grid; grid-template-columns: 1fr 1fr; gap: 25px; }
 .about p:first-child { margin-top: 0; }
